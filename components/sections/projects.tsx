@@ -19,7 +19,7 @@ export function Projects() {
           description="A selection of projects that showcase full-stack ownership — from architecture decisions to pixel-level polish."
         />
 
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           {projects.map((project, i) => (
             <ProjectCard
               key={project.slug}
