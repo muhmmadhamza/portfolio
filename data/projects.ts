@@ -14,7 +14,170 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-   {
+  {
+    slug: "DK Garage",
+    title: "DK Garage",
+    description:
+      "DK Garage is a premium automotive marketplace designed for the Malaysian vehicle market. It brings car rentals, vehicle purchasing, repairs, insurance, auctions, and financing together in one seamless platform. Users can discover vehicles and automotive services from verified dealers through a modern, user-friendly interface, creating an all-in-one automotive experience across devices.",
+    longDescription:
+
+      "DK Garage is a premium automotive marketplace designed for the Malaysian vehicle market. It brings car rentals, vehicle purchasing, repairs, insurance, auctions, and financing together in one seamless platform. Users can discover vehicles and automotive services from verified dealers through a modern, user-friendly interface, creating an all-in-one automotive experience across devices.s", image:
+      "/images/dkv.jpg",
+    tags: ["React", "TypeScript", "WebSockets", "Yjs", "Canvas API", "Node.js"],
+    liveUrl: "https://dk-vroom-ten.vercel.app/",
+    githubUrl: "https://github.com/muhmmadhamza?tab=repositories",
+    featured: true,
+    year: "2024",
+    features: [
+      "Real-time multiplayer editing with live cursors and presence",
+      "CRDT-based conflict-free document synchronization",
+      "Reusable component library with variant support",
+      "Full undo/redo history with time-travel snapshots",
+      "Exportable to SVG, PNG, and React component code",
+    ],
+    challenges: [
+      {
+        problem: "Maintaining consistent canvas state across clients with unreliable network conditions.",
+        solution:
+          "Adopted Yjs CRDTs over a WebSocket relay with offline persistence, so edits merge deterministically once connectivity is restored.",
+      },
+      {
+        problem: "Canvas rendering performance degraded with thousands of nested layers.",
+        solution:
+          "Built a custom quad-tree spatial index to only render nodes within the visible viewport, improving frame rate from 22fps to a steady 60fps.",
+      },
+    ],
+  },
+    {
+    slug: "view-before-you-move",
+    title: "View-before-you-move",
+    description:    "View Before You Move is an immersive VR-first property portal designed to help users make confident real-estate decisions. Users can explore VR-enabled properties before arranging an in-person visit, with a clean and modern interface for discovering, comparing, and evaluating homes across devices.",
+   longDescription:    "View Before You Move is an immersive VR-first property portal designed to help users make confident real-estate decisions. Users can explore VR-enabled properties before arranging an in-person visit, with a clean and modern interface for discovering, comparing, and evaluating homes across devices.",
+      
+       image: "/images/dev1.png",
+    tags: ["Property Teach", "VR Experience"],
+    liveUrl: "https://viewbeforeyoumove.com/",
+    githubUrl: "https://github.com/muhmmadhamza?tab=repositories",
+    featured: true,
+    year: "2024",
+    features: [
+      "Real-time multiplayer editing with live cursors and presence",
+      "CRDT-based conflict-free document synchronization",
+      "Reusable component library with variant support",
+      "Full undo/redo history with time-travel snapshots",
+      "Exportable to SVG, PNG, and React component code",
+    ],
+    challenges: [
+      {
+        problem: "Maintaining consistent canvas state across clients with unreliable network conditions.",
+        solution:
+          "Adopted Yjs CRDTs over a WebSocket relay with offline persistence, so edits merge deterministically once connectivity is restored.",
+      },
+      {
+        problem: "Canvas rendering performance degraded with thousands of nested layers.",
+        solution:
+          "Built a custom quad-tree spatial index to only render nodes within the visible viewport, improving frame rate from 22fps to a steady 60fps.",
+      },
+    ],
+  },
+      {
+    slug: "Digital Agency",
+    title: "Digital Agency",
+    description: "A conversion-focused agency website for businesses in Dubai and across the UAE. It presents web design, SEO, social media, branding, and e-commerce services in a unified experience. The portfolio highlights strong digital expertise while encouraging consultation requests. The responsive design supports local search visibility and premium brand positioning.",
+   longDescription:   "A conversion-focused agency website for businesses in Dubai and across the UAE. It presents web design, SEO, social media, branding, and e-commerce services in a unified experience. The portfolio highlights strong digital expertise while encouraging consultation requests. The responsive design supports local search visibility and premium brand positioning.",
+       image: "/images/digital.png",
+    tags: ["Agency Website", "Dubai UAE "],
+    liveUrl: "https://www.digitaluniverse.agency/",
+    githubUrl: "https://github.com/muhmmadhamza?tab=repositories",
+    featured: true,
+    year: "2024",
+    features: [
+      "Real-time multiplayer editing with live cursors and presence",
+      "CRDT-based conflict-free document synchronization",
+      "Reusable component library with variant support",
+      "Full undo/redo history with time-travel snapshots",
+      "Exportable to SVG, PNG, and React component code",
+    ],
+    challenges: [
+      {
+        problem: "Maintaining consistent canvas state across clients with unreliable network conditions.",
+        solution:
+          "Adopted Yjs CRDTs over a WebSocket relay with offline persistence, so edits merge deterministically once connectivity is restored.",
+      },
+      {
+        problem: "Canvas rendering performance degraded with thousands of nested layers.",
+        solution:
+          "Built a custom quad-tree spatial index to only render nodes within the visible viewport, improving frame rate from 22fps to a steady 60fps.",
+      },
+    ],
+  },
+        {
+    slug: "C2M Imports",
+    title: "C2M Imports",
+    description: 
+"A turnkey home-completion website for an importation and installation company in Mauritius. It showcases electrical, plumbing, kitchen, bathroom, appliance, and final-setup solutions. The site turns a broad service offering into a clear journey for homeowners and property clients. Visual service sections and direct enquiry paths make planning a finished home easier.",
+    longDescription:  
+    "A turnkey home-completion website for an importation and installation company in Mauritius. It showcases electrical, plumbing, kitchen, bathroom, appliance, and final-setup solutions. The site turns a broad service offering into a clear journey for homeowners and property clients. Visual service sections and direct enquiry paths make planning a finished home easier.",
+       image: "/images/home.png",
+    tags: ["Service Platform", "Mauritius"],
+    liveUrl: "https://www.digitaluniverse.agency/",
+    githubUrl: "https://github.com/muhmmadhamza?tab=repositories",
+    featured: true,
+    year: "2024",
+    features: [
+      "Real-time multiplayer editing with live cursors and presence",
+      "CRDT-based conflict-free document synchronization",
+      "Reusable component library with variant support",
+      "Full undo/redo history with time-travel snapshots",
+      "Exportable to SVG, PNG, and React component code",
+    ],
+    challenges: [
+      {
+        problem: "Maintaining consistent canvas state across clients with unreliable network conditions.",
+        solution:
+          "Adopted Yjs CRDTs over a WebSocket relay with offline persistence, so edits merge deterministically once connectivity is restored.",
+      },
+      {
+        problem: "Canvas rendering performance degraded with thousands of nested layers.",
+        solution:
+          "Built a custom quad-tree spatial index to only render nodes within the visible viewport, improving frame rate from 22fps to a steady 60fps.",
+      },
+    ],
+  },
+          {
+    slug: "Mauritius Travel & Tour",
+    title: "Mauritius Travel & Tour",
+    description: 
+    "A Mauritius tour platform helping visitors discover experiences across the north, south, east, and west of the island. It presents guided tours, airport transfers, customized requests, and organizer information. Destination-focused visuals make activities easy to explore. Clear booking and contact paths help travelers plan an experience that matches their interests.",
+    longDescription:  
+    "A Mauritius tour platform helping visitors discover experiences across the north, south, east, and west of the island. It presents guided tours, airport transfers, customized requests, and organizer information. Destination-focused visuals make activities easy to explore. Clear booking and contact paths help travelers plan an experience that matches their interests.",
+       image: "/images/place.png",
+    tags: ["Tours", "Booking"],
+    liveUrl: "https://www.digitaluniverse.agency/",
+    githubUrl: "https://github.com/muhmmadhamza?tab=repositories",
+    featured: true,
+    year: "2024",
+    features: [
+      "Real-time multiplayer editing with live cursors and presence",
+      "CRDT-based conflict-free document synchronization",
+      "Reusable component library with variant support",
+      "Full undo/redo history with time-travel snapshots",
+      "Exportable to SVG, PNG, and React component code",
+    ],
+    challenges: [
+      {
+        problem: "Maintaining consistent canvas state across clients with unreliable network conditions.",
+        solution:
+          "Adopted Yjs CRDTs over a WebSocket relay with offline persistence, so edits merge deterministically once connectivity is restored.",
+      },
+      {
+        problem: "Canvas rendering performance degraded with thousands of nested layers.",
+        solution:
+          "Built a custom quad-tree spatial index to only render nodes within the visible viewport, improving frame rate from 22fps to a steady 60fps.",
+      },
+    ],
+  },
+  {
     slug: "onevision",
     title: "onevision",
     description:
@@ -22,7 +185,7 @@ export const projects: Project[] = [
     longDescription:
       "onevision is a Figma-inspired canvas editor built to explore real-time collaboration at scale. Multiple users can edit the same canvas simultaneously with conflict-free replicated data types (CRDTs).",
     image:
-      "https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=1600&auto=format&fit=crop",
+      "/images/onevision.png",
     tags: ["React", "TypeScript", "WebSockets", "Yjs", "Canvas API", "Node.js"],
     liveUrl: "https://onevision.io/",
     githubUrl: "https://github.com/muhmmadhamza?tab=repositories",
@@ -91,7 +254,7 @@ export const projects: Project[] = [
     longDescription:
       "Overpower replaces spreadsheets for independent contractors with a clean, automated finance dashboard. It connects to bank accounts via Plaid, auto-categorizes transactions, and generates quarterly tax estimates.",
     image:
-      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1600&auto=format&fit=crop",
+      "/images/overpower.png",
     tags: ["React", "Next.js", "Tailwind CSS", "Prisma", "Plaid API", "Recharts"],
     liveUrl: "https://overpower.ai/",
     githubUrl: "https://github.com/muhmmadhamza?tab=repositories",
@@ -117,7 +280,7 @@ export const projects: Project[] = [
       },
     ],
   },
- 
+
   {
     slug: "devradar",
     title: "DevRadar",
@@ -128,6 +291,8 @@ export const projects: Project[] = [
     image:
       "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1600&auto=format&fit=crop",
     tags: ["Next.js", "Python", "FastAPI", "Redis", "PostgreSQL", "Docker"],
+        liveUrl: "https://absmd.us/",
+
     githubUrl: "https://github.com/ayaanraza/devradar",
     featured: false,
     year: "2023",
