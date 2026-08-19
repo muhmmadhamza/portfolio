@@ -11,6 +11,7 @@ export interface Project {
   features: string[];
   challenges: { problem: string; solution: string }[];
   year: string;
+  
 }
 
 export const projects: Project[] = [
